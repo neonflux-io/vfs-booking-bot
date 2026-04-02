@@ -1,7 +1,6 @@
 node_modules/
 dist/
 .next/
-.env
 *.env.local
 backend/.env
 
@@ -17,7 +16,6 @@ logs/
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 
 # Docker volumes
@@ -35,3 +33,4 @@ test-results/
 *.tsbuildinfo
 frontend/tsc_errors.txt
 backend/tsc_errors.txt
+config.bat
